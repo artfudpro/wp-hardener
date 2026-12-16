@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.wp-hardener-backups/
+*.sql
+wp-config.php
